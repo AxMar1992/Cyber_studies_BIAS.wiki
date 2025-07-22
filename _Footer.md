@@ -1,0 +1,1 @@
+[Categories](https://en.wikipedia.org/wiki/Help:Category): [Cognitive biases](https://en.wikipedia.org/wiki/Category:Cognitive_biases)
